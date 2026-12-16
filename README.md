@@ -1,122 +1,207 @@
-Pasang
-
+Pasang (@pasang111)
 Python Developer | AI & Machine Learning Enthusiast | Backend Engineer | Reverse Engineering
+
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Python+Developer;AI+%26+Machine+Learning+Enthusiast;Backend+Engineer;Reverse+Engineering+Explorer;Always+Learning.+Always+Building." alt="Typing SVG" />
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/AI%20%26%20ML-Enthusiast-FF6F00?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Backend-Engineer-2C3E50?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Reverse-Engineering-8A2BE2?style=for-the-badge" />
+</p>
 
 About Me
 
-I'm a software developer interested in Python engineering, Artificial Intelligence, Machine Learning, backend development, and reverse engineering.
+I'm a software developer passionate about building practical software, exploring intelligent systems, and understanding how things work under the hood.
 
-I enjoy building practical software solutions, exploring emerging technologies, and understanding the internal architecture of modern software systems.
+My interests revolve around Python engineering, Artificial Intelligence, Machine Learning, backend development, and low-level software analysis.
 
-My interests include Large Language Models (LLMs), Transformer Architectures, Natural Language Processing (NLP), Hugging Face, Windows Internals, and Binary Analysis.
+I enjoy bridging the gap between theoretical computer science and practical engineering — from experimenting with Transformer architectures and Large Language Models to investigating Windows internals and binary executable structures.
 
-Currently, I'm working on a DLL Reverse Engineering Workbench, a Python and Flask-based application for inspecting Windows DLLs and analyzing Portable Executable (PE) structures.
-
-I also practice problem-solving and algorithmic challenges through LeetCode to strengthen my computer science fundamentals.
-
+Currently Building: DLL Reverse Engineering Workbench
+Currently Exploring: LLMs, Transformers, NLP & Hugging Face
+Primary Language: Python
+Interested In: Backend Engineering & Binary Analysis
+Problem Solving: LeetCode
+Mindset: Learn deeply. Build practically. Improve continuously.
 Technical Interests
-Artificial Intelligence and Machine Learning
-Large Language Models and Transformer Architectures
-Natural Language Processing
-Hugging Face and Open-Source AI
-Python Software Engineering
-Backend Development and REST APIs
-Reverse Engineering and Binary Analysis
-Windows Internals and PE Architecture
-Data Structures and Algorithms
+Domain	Areas of Interest
+Artificial Intelligence	Machine Learning, Deep Learning, LLMs
+Transformers & NLP	Attention, Tokenization, Embeddings
+Python Engineering	Application Architecture, Modular Design
+Backend Development	Flask, REST APIs, HTTP
+Reverse Engineering	DLL Analysis, PE Architecture, Binary Parsing
+Windows Internals	PE Headers, Executable Metadata
+Computer Science	Algorithms, Data Structures, Big-O
+Currently Exploring
+Artificial Intelligence & Machine Learning: Understanding ML fundamentals, deep learning architectures, and practical AI applications.
+Transformer Architectures: Exploring attention mechanisms, embeddings, tokenization, and language model internals.
+Hugging Face Ecosystem: Experimenting with pretrained models, Transformers, and open-source AI tools.
+Python Engineering: Building modular applications, reusable components, and maintainable systems.
+Backend Development: Developing web applications and backend services using Python and Flask.
+Binary Analysis: Investigating executable formats, binary structures, byte manipulation, and hexadecimal representations.
+Windows Internals: Exploring PE headers, DLL structures, machine identifiers, and executable metadata.
+Algorithmic Problem Solving: Practicing data structures, algorithms, and computational complexity.
+Frontend Development: Exploring JavaScript and its integration with Python-powered applications.
 Technology Stack
-
 Programming Languages
 
-Python JavaScript HTML5 CSS3
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+</p>
 
-AI & Machine Learning
+Artificial Intelligence & Machine Learning
 
-Machine Learning Transformers Hugging Face NLP LLMs Embeddings
+<p>
+<img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square" />
+<img src="https://img.shields.io/badge/Deep%20Learning-8A2BE2?style=flat-square" />
+<img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/NLP-5A67D8?style=flat-square" />
+<img src="https://img.shields.io/badge/LLMs-8A2BE2?style=flat-square" />
+</p>
 
-Backend Development
+Backend & Web Development
 
-Flask HTTP REST APIs
+<p>
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+<img src="https://img.shields.io/badge/REST%20API-009688?style=flat-square" />
+<img src="https://img.shields.io/badge/HTTP-005C84?style=flat-square" />
+</p>
 
-Reverse Engineering
+Reverse Engineering & Binary Analysis
 
-Python struct PE Format DLL Analysis Binary Parsing Hexadecimal
+<p>
+<img src="https://img.shields.io/badge/PE%20Format-0078D4?style=flat-square" />
+<img src="https://img.shields.io/badge/DLL%20Analysis-6A5ACD?style=flat-square" />
+<img src="https://img.shields.io/badge/Binary%20Parsing-333333?style=flat-square" />
+<img src="https://img.shields.io/badge/Hexadecimal-FF8C00?style=flat-square" />
+<img src="https://img.shields.io/badge/Python%20struct-3776AB?style=flat-square&logo=python&logoColor=white" />
+</p>
 
 Tools & Platforms
 
-Git GitHub VS Code PowerShell LeetCode
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" />
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
+</p>
 
-Current Project
+Featured Project
 DLL Reverse Engineering Workbench
 
-A Python-powered web application designed for Windows DLL inspection and Portable Executable analysis.
+A Python-powered web application for inspecting Windows DLLs and analyzing Portable Executable (PE) structures.
 
-Technology: Python, Flask, HTML, CSS, JavaScript
+DLL Reverse Engineering Workbench is an ongoing project focused on understanding the internal architecture of Windows Dynamic Link Libraries and Portable Executable files.
 
-Key Features:
+Built using Python and Flask, it provides a browser-based interface for uploading DLL files, processing binary data, inspecting executable headers, and extracting structural metadata.
 
-DLL file uploading and processing.
-Portable Executable signature validation.
-DOS Header inspection.
-PE header offset extraction.
-COFF File Header analysis.
-Machine architecture identification.
-Binary data parsing and interpretation.
+Key Features
 
-Core Concepts:
+Binary File Processing: Upload and process DLL files through a browser-based interface.
+Executable Identification: Inspect DLL files and examine their basic characteristics.
+PE Signature Validation: Locate and validate Portable Executable signatures.
+DOS Header Inspection: Extract DOS header information and identify PE header offsets.
+COFF Header Analysis: Examine machine architecture identifiers and section metadata.
+Binary Data Interpretation: Convert raw byte sequences into meaningful numerical values.
 
-Windows PE architecture.
-Binary parsing and data extraction.
-Low-level data representation.
-Backend file processing.
+Technology Stack
+
+Python Flask HTML5 CSS3 JavaScript Python struct
+
+Core Engineering Concepts
+
+Windows Portable Executable architecture.
+Binary parsing and structured data extraction.
+Low-level data representation and byte manipulation.
+Backend file-processing workflows.
+Reverse engineering fundamentals.
 Modular Python application development.
-Currently Learning
-Machine Learning and Deep Learning fundamentals.
-Transformer architectures and attention mechanisms.
-Large Language Models and NLP applications.
-Hugging Face and pretrained models.
-Advanced Python development.
-Flask application architecture.
-Windows PE structures and binary analysis.
-JavaScript and frontend development.
-Data Structures and Algorithms.
-Problem Solving
+Problem Solving & Competitive Programming
+LeetCode — Pasang Ace
 
-LeetCode: Pasang Ace
+I actively practice algorithmic challenges to strengthen my problem-solving abilities and improve my understanding of computer science fundamentals.
 
-Practicing algorithmic challenges to improve problem-solving skills and strengthen computer science fundamentals.
+My focus includes:
 
-Areas of focus:
-
-Data Structures and Algorithms
-Searching and Sorting
-Arrays, Strings, and Hash Maps
-Linked Lists, Stacks, and Queues
-Recursion and Algorithmic Patterns
-Time and Space Complexity
-Future Goals
-Explore advanced Machine Learning and Deep Learning.
-Understand Transformer and LLM internals.
-Develop AI-powered applications.
-Build more advanced Python applications.
-Explore Windows internals and executable formats.
-Improve reverse engineering and binary analysis skills.
-Strengthen algorithmic problem-solving abilities.
-Collaboration Interests
-
-I'm interested in collaborating on projects involving:
-
-Artificial Intelligence and Machine Learning.
-Python development and software engineering.
-Backend systems and web applications.
-Natural Language Processing.
-Developer tools and automation.
-Reverse engineering and binary analysis.
-Open-source software.
-Connect With Me
-GitHub: @pasang111
-LeetCode: Pasang Ace
+Data Structures & Algorithms
+Arrays, Strings & Hash Maps
+Linked Lists, Stacks & Queues
+Searching & Sorting
+Recursion & Algorithmic Patterns
+Time & Space Complexity
+Efficient Python Implementations
 
 <p align="center">
-"Always learning, building, and improving."
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-Pasang%20Ace-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+</p>
+
+Engineering & Development Focus
+Focus Area	What I'm Working On
+Artificial Intelligence & Machine Learning	ML fundamentals, deep learning, pretrained models
+Transformer Architectures	Attention mechanisms, embeddings, tokenization
+Python Engineering	Modular design, reusable components, application architecture
+Reverse Engineering	PE headers, DLL structures, binary parsing
+Backend Engineering	Flask, REST APIs, file processing
+Computer Science	Algorithms, data structures, complexity analysis
+Frontend Development	HTML5, CSS3, JavaScript
+Future Areas of Exploration
+Advanced Machine Learning and Deep Learning.
+Transformer internals and attention mechanisms.
+Large Language Model experimentation and implementation.
+Hugging Face model development and deployment.
+NLP applications and AI-powered software systems.
+Advanced PE header and section analysis.
+Import Address Table (IAT) and Export Directory analysis.
+DLL dependency inspection.
+Advanced binary analysis and reverse engineering.
+More complex algorithmic patterns and optimization techniques.
+Collaboration & Open Source
+
+I'm interested in connecting with developers and collaborating on projects involving:
+
+Artificial Intelligence and Machine Learning.
+Transformer-based applications and Natural Language Processing.
+Python development and software engineering.
+Backend systems and web application development.
+Developer tools and automation.
+Reverse engineering and binary analysis.
+Windows internals and executable file formats.
+Open-source software and computer science projects.
+Connect With Me
+
+<p align="center">
+<a href="https://github.com/pasang111">
+<img src="https://img.shields.io/badge/GitHub-pasang111-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-Pasang%20Ace-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+</p>
+
+Developer Philosophy
+
+<p align="center">
+<i>"Understand the fundamentals. Explore the internals. Build something meaningful."</i>
+</p>
+
+<p align="center">
+<b>Engineering practical software. Exploring intelligent systems. Understanding the architecture behind modern computing.</b>
+</p>
+
+<p align="center">
+Always Learning. Always Building. Always Improving.
+</p>
+
+<p align="center">
+Thanks for visiting my profile.
 </p>
