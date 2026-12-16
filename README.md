@@ -1,4 +1,5 @@
 Pasang (@pasang111)
+
 Python Developer | AI & Machine Learning Enthusiast | Backend Engineer | Reverse Engineering
 
 <p align="center">
@@ -55,36 +56,46 @@ Programming Languages
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
 </p>
 
-Artificial Intelligence & Machine Learning
+Frameworks & Libraries
+
+<p>
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+<img src="https://img.shields.io/badge/Hugging%20Face%20Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/Python%20Standard%20Library-3776AB?style=flat-square&logo=python&logoColor=white" />
+</p>
+
+AI & Machine Learning
 
 <p>
 <img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=flat-square" />
 <img src="https://img.shields.io/badge/Deep%20Learning-8A2BE2?style=flat-square" />
-<img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/NLP-5A67D8?style=flat-square" />
-<img src="https://img.shields.io/badge/LLMs-8A2BE2?style=flat-square" />
+<img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square" />
+<img src="https://img.shields.io/badge/Natural%20Language%20Processing-5A67D8?style=flat-square" />
+<img src="https://img.shields.io/badge/Large%20Language%20Models-8A2BE2?style=flat-square" />
+<img src="https://img.shields.io/badge/Embeddings%20%26%20Attention-008080?style=flat-square" />
 </p>
 
-Backend & Web Development
+Backend & Web Technologies
 
 <p>
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/REST%20API-009688?style=flat-square" />
 <img src="https://img.shields.io/badge/HTTP-005C84?style=flat-square" />
+<img src="https://img.shields.io/badge/REST%20APIs-009688?style=flat-square" />
+<img src="https://img.shields.io/badge/Client--Server%20Architecture-444444?style=flat-square" />
+<img src="https://img.shields.io/badge/Web%20Development-1572B6?style=flat-square" />
 </p>
 
 Reverse Engineering & Binary Analysis
 
 <p>
-<img src="https://img.shields.io/badge/PE%20Format-0078D4?style=flat-square" />
+<img src="https://img.shields.io/badge/Windows%20PE%20Format-0078D4?style=flat-square" />
 <img src="https://img.shields.io/badge/DLL%20Analysis-6A5ACD?style=flat-square" />
 <img src="https://img.shields.io/badge/Binary%20Parsing-333333?style=flat-square" />
 <img src="https://img.shields.io/badge/Hexadecimal-FF8C00?style=flat-square" />
-<img src="https://img.shields.io/badge/Python%20struct-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Little--Endian-795548?style=flat-square" />
+<img src="https://img.shields.io/badge/Windows%20Internals-0078D4?style=flat-square" />
 </p>
 
-Tools & Platforms
+Development Tools & Platforms
 
 <p>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
@@ -104,20 +115,17 @@ DLL Reverse Engineering Workbench is an ongoing project focused on understanding
 Built using Python and Flask, it provides a browser-based interface for uploading DLL files, processing binary data, inspecting executable headers, and extracting structural metadata.
 
 Key Features
-
 Binary File Processing: Upload and process DLL files through a browser-based interface.
 Executable Identification: Inspect DLL files and examine their basic characteristics.
 PE Signature Validation: Locate and validate Portable Executable signatures.
 DOS Header Inspection: Extract DOS header information and identify PE header offsets.
 COFF Header Analysis: Examine machine architecture identifiers and section metadata.
 Binary Data Interpretation: Convert raw byte sequences into meaningful numerical values.
-
 Technology Stack
 
 Python Flask HTML5 CSS3 JavaScript Python struct
 
 Core Engineering Concepts
-
 Windows Portable Executable architecture.
 Binary parsing and structured data extraction.
 Low-level data representation and byte manipulation.
